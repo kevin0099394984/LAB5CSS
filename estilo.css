@@ -1,0 +1,152 @@
+/* Creado por Kevin - 30/09/2025 */
+
+/* ===== Parte 2: Selector de Etiqueta ===== */
+body {
+  background-color: #f4f4f4;   /* color de fondo */
+  font-family: 'Montserrat', sans-serif; /* fuente principal */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+  padding-top: 80px; /* espacio para la barra fija */
+}
+
+/* ===== Parte 2: Selector de ID ===== */
+#encabezado-principal {
+  text-align: center;   /* centra el texto */
+  color: #0077cc;       /* cambia el color */
+  font-size: 40px;      /* aumenta el tamaño de la fuente */
+  padding: 20px;
+  background: #e6f2ff;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* ===== Parte 3: Tipografía y Selectores Avanzados ===== */
+.destacado {
+  font-weight: bold;          /* texto en negrita */
+  background-color: yellow;   /* fondo amarillo para resaltar */
+}
+
+/* ===== Parte 3: Pseudo-clases ===== */
+.menu-navegacion a {
+  text-decoration: none; /* quita subrayado */
+  color: #0077cc;
+  font-weight: 700;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.menu-navegacion a:hover {
+  color: #ff6600; /* cambia color al pasar el cursor */
+}
+
+/* ===== Parte 4: Box Model en tarjeta ===== */
+.tarjeta-destino {
+  border: 1px solid #ccc;   /* borde gris claro */
+  padding: 16px;            /* espacio interior */
+  margin: 20px auto;        /* separación exterior */
+  width: 80%;               /* ancho relativo */
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  position: relative;       /* referencia para elementos absolutos */
+}
+
+/* Imagen dentro de la tarjeta con float */
+.tarjeta-destino img {
+  float: left;          /* imagen flotante a la izquierda */
+  margin-right: 15px;   /* espacio a la derecha */
+  border-radius: 5px;
+}
+
+/* Etiqueta "Nuevo" */
+.etiqueta-nuevo {
+  position: absolute;   /* posición absoluta dentro de la tarjeta */
+  top: 10px;
+  right: 10px;
+  background: #ff6600;
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.8em;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* ===== Parte 4: Posicionamiento fijo en navegación ===== */
+.menu-navegacion {
+  display: flex;
+  justify-content: center;
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+
+  position: fixed;  /* se queda fija arriba */
+  top: 0;
+  width: 100%;
+  left: 0;
+  z-index: 1000;
+}
+
+/* ===== Footer ===== */
+.pie-de-pagina {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* ===== Parte 5: Responsive ===== */
+img {
+  max-width: 100%;  /* imágenes flexibles */
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  #encabezado-principal {
+    font-size: 28px; /* reduce tamaño del título */
+  }
+
+  .tarjeta-destino {
+    width: 100%; /* ocupa todo el ancho en móvil */
+  }
+
+  .menu-navegacion {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-navegacion a {
+    margin: 10px 0;
+  }
+}
+
+/* ===== Efecto de Explosión ===== */
+#explosion {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #ff6600, #ff0000, #000);
+  animation: boom 1s ease-out forwards;
+  z-index: 2000;
+}
+
+@keyframes boom {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  70% {
+    transform: scale(3);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(5);
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* Fin del archivo estilo.css */
